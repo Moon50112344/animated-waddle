@@ -1,0 +1,20 @@
+{
+  "name": "moon-studio-discord-explore",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone Discord bot service for managing Moon Studio Virtual PC instances over an authenticated HTTPS API.",
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "register": "node index.js --register-only",
+    "check": "node --check index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.4.7"
+  }
+}
